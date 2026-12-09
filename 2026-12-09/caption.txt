@@ -1,0 +1,28 @@
+🚀 Data AI News | 9 December 2026
+
+Agents grew up this week
+
+8 important updates you shouldn't miss!
+
+🧠 AWS + Salesforce finally named the agent read layer — and put a price on it
+🛡️ AWS Greenlight turns plain-English rules into hard limits for agents
+🧩 Amazon shipped Ergo: a 1.1T open-weight model built for agents
+🚀 Cognition's Devin is now a $78B coding agent
+
+Which story will matter in 6 months? 👇
+
+Save this post & share it with your tech circle!
+
+Follow @dataaimentor for more updates on Data, AI & Cloud.
+
+📚 Sources
+• AWS Context GA + Salesforce Agent Memory — AWS & Salesforce newsroom
+• AWS Greenlight preview — AWS News
+• Amazon Ergo open-weight model — About Amazon
+• AWS Trainium4 + P7-VeraRubin UltraServers — AWS News
+• Cognition's $78B round — Reuters via Axios
+• Baseten $3B Series G at $30B — TechCrunch
+• F5 to acquire Zenity (~$700M) — GlobeNewswire
+• NVIDIA Kyber Galaxy + SpaceX — NVIDIA Newsroom
+
+#DataAINews #DataEngineering #ArtificialIntelligence #AgenticAI #AWS #NVIDIA #CloudComputing #TechNews #Anthropic #Databricks #Snowflake #Salesforce #Cognition #SpaceX #CyberSecurity

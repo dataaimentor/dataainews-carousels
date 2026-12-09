@@ -1,0 +1,100 @@
+{
+  "date_ist": "2026-12-09",
+  "weekday": "Wednesday",
+  "day_index": 3,
+  "cover_layout": "Hero Story",
+  "visual_style": "Tech Terminal",
+  "palette": "Purple + Coral + warm sand + off-white",
+  "palette_hex": {
+    "purple": "#6B46C1",
+    "purple_dark": "#4A2E8F",
+    "coral": "#F97066",
+    "coral_soft": "#FDD9D5",
+    "sand": "#FBF7F1",
+    "sand_card": "#F5EEE4",
+    "offwhite": "#FDFAF5",
+    "plum_text": "#201A24",
+    "muted": "#6B5E6B"
+  },
+  "cta_line": "Which story will matter in 6 months?",
+  "cover_title": "Agents grew up this week",
+  "cover_subtitle": "Memory, governance, open models and a $78B coding agent — the agent stack filled in across 72 hours.",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "AGENT INFRA",
+      "subject": "AWS Context GA + Salesforce Agent Memory",
+      "publisher": "AWS & Salesforce newsroom",
+      "sources": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+        "https://theinference.org/article/salesforce-and-aws-name-databricks-and-snowflake-their-agent-read-layer-and-neither-has-billed-yet"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "AGENT GOVERNANCE",
+      "subject": "AWS Greenlight preview",
+      "publisher": "AWS News",
+      "sources": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "MODELS",
+      "subject": "Amazon Ergo open-weight model",
+      "publisher": "About Amazon",
+      "sources": [
+        "https://www.aboutamazon.com/amazon-ergo"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "COMPUTE",
+      "subject": "AWS Trainium4 + P7-VeraRubin UltraServers",
+      "publisher": "AWS News",
+      "sources": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "INDUSTRY MOVES",
+      "subject": "Cognition $3B round at $78B",
+      "publisher": "Reuters via Axios",
+      "sources": [
+        "https://www.axios.com/2026/12/04/cognition-ai-coding-valuation",
+        "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "INFRA",
+      "subject": "Baseten $3B Series G at $30B",
+      "publisher": "TechCrunch",
+      "sources": [
+        "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "SECURITY",
+      "subject": "F5 acquires Zenity (~$700M)",
+      "publisher": "GlobeNewswire",
+      "sources": [
+        "https://aifundingtracker.com/ai-funding-news-december-3-4-2026/"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "FRONTIER",
+      "subject": "NVIDIA Kyber Galaxy + SpaceX Starmind",
+      "publisher": "NVIDIA Newsroom",
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex"
+      ]
+    }
+  ]
+}
