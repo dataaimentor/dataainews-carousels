@@ -1,17 +1,17 @@
 🚀 Data AI News | 9 December 2026
 
-The agent stack just grew up — AWS re:Invent, Cognition at $78B, Amazon Ergo and NVIDIA Rubin in orbit.
+Claude just found a dwarf planet. And that was only the 4th most interesting thing this week.
 
-8 Data + AI updates engineers can't skip:
+8 Data + AI updates from the last 72 hours you can't skip:
 
-🔗 AWS Context GA + Salesforce Agent Memory — the agent read layer gets a price tag
-🛡️ AWS Greenlight compiles English policy into hard AI agent guardrails
-🧩 Amazon Ergo — 1.1T open-weight MoE for coding + agents, $1/$3 per M tokens
-🖥️ AWS Trainium4 & P7-VeraRubin UltraServers — the two-track compute bet
-🚀 Cognition AI valued at $78B — Devin's parent, $1.4B revenue run rate
-⚡ Baseten Series G at $30B — dedicated AI inference infrastructure
-🔒 F5 acquires Zenity for ~$700M — AI agent security as an M&A category
-🛰️ NVIDIA Kyber Galaxy — 72 Rubin GPUs to low Earth orbit on SpaceX Starship
+🪐 Anthropic's Claude searched public telescope data and found a real Planet-Nine candidate — in under 5 hours
+🖼️ Google's Nano Banana 3 ships 6 editable layers + SVG export — image gen → real design files
+🪄 Meta's Muse Ember 1.1: +5 Intelligence Index, 43% cheaper per task, but higher hallucinations
+🎨 Canva Cora is one agent that builds decks, docs, sheets, websites and videos
+🔐 Anthropic bars Claude from new cryptography-breaking work — Microsoft's Brad Smith echoes the line
+🧑‍💼 a16z leads Concept's $18M seed — Operator is pitched as a replacement hire
+⚡ Inco AI raises $45M — serves 2T tokens/day for one customer, 5x throughput in 10 days
+🪝 531 attacker websites phish AI coding agents via fake "Continuous Backups" skills (Palo Alto Unit 42)
 
 Which AI news story will matter in 6 months? Comment the slide number 👇
 
@@ -19,13 +19,13 @@ Save this post for your next standup or interview, and share it with a teammate 
 Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
 
 📚 Sources
-• AWS Context GA + Salesforce Agent Memory — AWS & Salesforce newsroom
-• AWS Greenlight preview — AWS News
-• Amazon Ergo open-weight model — About Amazon
-• AWS Trainium4 + P7-VeraRubin UltraServers — AWS News
-• Cognition AI $3B round at $78B — Reuters via Axios
-• Baseten $3B Series G at $30B — TechCrunch
-• F5 to acquire Zenity (~$700M) — AI Funding Tracker
-• NVIDIA Kyber Galaxy + SpaceX — NVIDIA Newsroom
+• Claude finds dwarf planet — anthropic.com/research
+• Nano Banana 3 — blog.google / Gemini / Workspace
+• Meta Muse Ember 1.1 — artificialanalysis.ai
+• Canva Cora agent — canva.com/newsroom
+• Anthropic crypto-breaking ban — anthropic.com/legal/usage-policy
+• Concept $18M a16z seed — TechCrunch / rclabs
+• Inco AI $45M seed — SiliconANGLE
+• 531 sites phish coding agents — Palo Alto Unit 42
 
-#DataAINews #DataEngineering #ArtificialIntelligence #AgenticAI #AIAgents #AWS #AWSReInvent #NVIDIA #VeraRubin #CloudComputing #Anthropic #Databricks #Snowflake #Salesforce #Cognition #Devin #Baseten #SpaceX #CyberSecurity #OpenSourceAI #LLM #MachineLearning #TechNews
+#DataAINews #DataEngineering #ArtificialIntelligence #AgenticAI #AIAgents #Anthropic #Claude #GoogleGemini #Meta #Canva #AICybersecurity #PromptInjection #a16z #AIFunding #Inference #LLM #MachineLearning #CloudComputing #TechNews #AIRegulation
