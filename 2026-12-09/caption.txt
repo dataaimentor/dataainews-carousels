@@ -1,28 +1,31 @@
 🚀 Data AI News | 9 December 2026
 
-Agents grew up this week
+The agent stack just grew up — AWS re:Invent, Cognition at $78B, Amazon Ergo and NVIDIA Rubin in orbit.
 
-8 important updates you shouldn't miss!
+8 Data + AI updates engineers can't skip:
 
-🧠 AWS + Salesforce finally named the agent read layer — and put a price on it
-🛡️ AWS Greenlight turns plain-English rules into hard limits for agents
-🧩 Amazon shipped Ergo: a 1.1T open-weight model built for agents
-🚀 Cognition's Devin is now a $78B coding agent
+🔗 AWS Context GA + Salesforce Agent Memory — the agent read layer gets a price tag
+🛡️ AWS Greenlight compiles English policy into hard AI agent guardrails
+🧩 Amazon Ergo — 1.1T open-weight MoE for coding + agents, $1/$3 per M tokens
+🖥️ AWS Trainium4 & P7-VeraRubin UltraServers — the two-track compute bet
+🚀 Cognition AI valued at $78B — Devin's parent, $1.4B revenue run rate
+⚡ Baseten Series G at $30B — dedicated AI inference infrastructure
+🔒 F5 acquires Zenity for ~$700M — AI agent security as an M&A category
+🛰️ NVIDIA Kyber Galaxy — 72 Rubin GPUs to low Earth orbit on SpaceX Starship
 
-Which story will matter in 6 months? 👇
+Which AI news story will matter in 6 months? Comment the slide number 👇
 
-Save this post & share it with your tech circle!
-
-Follow @dataaimentor for more updates on Data, AI & Cloud.
+Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
 
 📚 Sources
 • AWS Context GA + Salesforce Agent Memory — AWS & Salesforce newsroom
 • AWS Greenlight preview — AWS News
 • Amazon Ergo open-weight model — About Amazon
 • AWS Trainium4 + P7-VeraRubin UltraServers — AWS News
-• Cognition's $78B round — Reuters via Axios
+• Cognition AI $3B round at $78B — Reuters via Axios
 • Baseten $3B Series G at $30B — TechCrunch
-• F5 to acquire Zenity (~$700M) — GlobeNewswire
+• F5 to acquire Zenity (~$700M) — AI Funding Tracker
 • NVIDIA Kyber Galaxy + SpaceX — NVIDIA Newsroom
 
-#DataAINews #DataEngineering #ArtificialIntelligence #AgenticAI #AWS #NVIDIA #CloudComputing #TechNews #Anthropic #Databricks #Snowflake #Salesforce #Cognition #SpaceX #CyberSecurity
+#DataAINews #DataEngineering #ArtificialIntelligence #AgenticAI #AIAgents #AWS #AWSReInvent #NVIDIA #VeraRubin #CloudComputing #Anthropic #Databricks #Snowflake #Salesforce #Cognition #Devin #Baseten #SpaceX #CyberSecurity #OpenSourceAI #LLM #MachineLearning #TechNews
