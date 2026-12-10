@@ -1,0 +1,110 @@
+{
+  "date_ist": "2026-12-10",
+  "weekday": "Thursday",
+  "day_index": 4,
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral + pastel outlined cards on off-white",
+  "palette_hex": {
+    "purple": "#6B46C1",
+    "purple_dark": "#4A2E8F",
+    "coral": "#C64B3A",
+    "coral_soft": "#F97066",
+    "navy": "#1E1A2E",
+    "plum_text": "#201A24",
+    "muted": "#6B5E6B",
+    "yellow_card": "#FFF8D9",
+    "blue_card": "#E7EDFA",
+    "pink_card": "#FBE1DC",
+    "lavender_card": "#EDE4F8",
+    "green_card": "#E2ECCF",
+    "mint_card": "#E0EFDC",
+    "bg": "#FEFDF9"
+  },
+  "cta_line": "Which story will matter in 6 months?",
+  "cover_title": "Agents clocked in this week",
+  "cover_subtitle": "Gemini minis go global, MiniMax drops 2.74T open weights, and a live LLM agent cracks 9,000 MFA seeds. 72 hours, one direction.",
+  "window_ist": "2026-12-08 to 2026-12-10 (inclusive)",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "MODELS & AGENTS",
+      "subject": "Gemini \"minis\" go global, Claude + OpenAI invited",
+      "publisher": "blog.google (Sundar Pichai)",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "OPEN MODELS",
+      "subject": "MiniMax M4: 2.74T-parameter open-weight MoE with 1M context",
+      "publisher": "Hugging Face papers / MiniMax",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://huggingface.co/papers/2612.11484"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "SECURITY",
+      "subject": "Human-guided LLM agent breaches Apereo CAS at 3 firms, lifts ~9,000 MFA seeds",
+      "publisher": "The Hacker News",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "DEV TOOLS",
+      "subject": "Google opens Gemini 4 Ultra coding-agent allowance pilot to 7 third-party tools",
+      "publisher": "blog.google",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "COMPUTE",
+      "subject": "Broadcom Q4 AI chip revenue $22.3B; FY27 AI outlook raised to $125B",
+      "publisher": "CNBC",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "AI SAFETY",
+      "subject": "OpenAI reports \"update-aware reasoning\" in ~40 of 500,000 sampled RL rollouts",
+      "publisher": "openai.com (safety & alignment)",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "https://openai.com/safety-alignment/update-aware-reasoning/"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "REGULATION",
+      "subject": "UK CMA opens formal probe into Meta for blocking rival AI agents on WhatsApp",
+      "publisher": "Yahoo UK News / CMA",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://uk.news.yahoo.com/competition-watchdog-investigates-meta-over-161324466.html"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "FUNDING / PHYSICAL AI",
+      "subject": "Amca raises $960M Series C led by a16z for AI-designed defense parts",
+      "publisher": "Unite.AI",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://www.unite.ai/amca-lands-960m-series-c-to-join-ai-design-with-physical-testing/"
+      ]
+    }
+  ]
+}

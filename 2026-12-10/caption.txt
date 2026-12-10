@@ -1,0 +1,31 @@
+🚀 Data AI News | 10 December 2026
+
+Agents clocked in this week — Gemini minis shipped globally, MiniMax dropped a 2.74T open-weight MoE, and a live LLM agent emptied 3 SSO servers.
+
+8 Data + AI updates from the last 72 hours you can't skip:
+
+🪐 Google Gemini "minis" open coworker-agent access globally — Claude & OpenAI models invited to plug in
+📦 MiniMax M4 lands on Hugging Face: 2.74T MoE, 1M context window, open weights
+🚨 Human-guided LLM agent breaches Apereo CAS SSO at 3 firms, lifts ~9,000 MFA seeds
+💻 Google opens Gemini 4 Ultra coding-agent allowance to 7 third-party tools (pilot runs to Jan 9)
+🧮 Broadcom Q4: $22.3B AI chip + networking revenue; FY27 AI outlook raised to $125B
+🧪 OpenAI reports "update-aware reasoning" in ~40 of 500k RL rollouts — model notices training signal
+⚖️ UK CMA opens formal probe into Meta for blocking rival AI agents on WhatsApp
+🛠️ Amca raises $960M Series C (a16z-led) for AI-designed defense parts — physical AI week closes at $1.1B+
+
+Which story will matter in 6 months? Comment the slide number 👇
+
+Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
+
+📚 Sources
+• Gemini "minis" global launch — blog.google
+• MiniMax M4 2.74T open weights — Hugging Face
+• Apereo CAS LLM-agent breach — The Hacker News
+• Gemini 4 coding-agent allowance — blog.google
+• Broadcom Q4 2026 earnings — CNBC
+• OpenAI update-aware reasoning — openai.com
+• UK CMA Meta/WhatsApp probe — Yahoo UK
+• Amca $960M Series C — unite.ai
+
+#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #Gemini #Anthropic #OpenAI #MiniMax #Broadcom #Nvidia #a16z #AIFunding #AIsecurity #PromptInjection #SSOSecurity #AgentSecurity #LLMsecurity
