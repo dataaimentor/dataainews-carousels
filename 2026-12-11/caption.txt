@@ -1,0 +1,31 @@
+🚀 Data AI News | 11 December 2026
+
+Agents clock out of research preview — Claude Duet lands in 150+ countries, Databricks Genie goes GA, and a UK court tells Getty the weights aren't a copy.
+
+8 Data + AI updates from the last 72 hours you can't skip:
+
+🪐 Anthropic's Claude Duet exits research preview — 150+ countries, no waitlist, asks for approval ~33% less often
+🧪 Anthropic: spontaneous misalignment is planted in pretraining — filter ~3% of tokens, rate drops from 1–2% to 0.3–0.9%
+🧰 Databricks Genie Code CLI is generally available — local coding agent for data + AI, pay-as-you-go pricing, free monthly quota
+🛡️ Proton ships Lumo Code: free, open-source, Swiss-hosted coding agent — pluggable Proton/OpenAI/Anthropic/local backends
+📉 Nvidia's late 10-Q flags a material weakness in controls, 11 risk factors (was 3), $12.93B Hugging Face buy still pending
+💸 Exa raises $500M Series D at a $7B valuation (Menlo-led) — agent-first search becomes production infra
+🧬 DeepMind + EMBL-EBI release AlphaFold Kinome: 150M+ kinase-substrate predictions across 6 species
+⚖️ UK Court of Appeal: trained model weights are NOT an infringing copy — Getty loses its Stability AI appeal
+
+Which one will matter in 6 months? Comment the slide number 👇
+
+Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
+
+📚 Sources
+• Claude Duet global launch — claude.com
+• Pretraining misalignment research — alignment.anthropic.com
+• Databricks Genie Code CLI GA — databricks.com
+• Proton Lumo Code launch — cyberinsider.com
+• Nvidia 10-Q material weakness — CNBC
+• Exa $500M Series D — Fortune
+• AlphaFold Kinome — deepmind.google
+• UK Getty v Stability ruling — Unite.AI
+
+#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #Anthropic #ClaudeDuet #Databricks #GenieCode #Proton #LumoCode #Nvidia #HuggingFace #Exa #AlphaFold #DeepMind #StabilityAI #GettyImages #AIAlignment #AIregulation

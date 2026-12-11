@@ -1,0 +1,113 @@
+{
+  "date_ist": "2026-12-11",
+  "weekday": "Friday",
+  "day_index": 5,
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral + pastel outlined cards on off-white",
+  "palette_hex": {
+    "purple": "#6B46C1",
+    "purple_dark": "#4A2E8F",
+    "coral": "#C64B3A",
+    "coral_soft": "#F97066",
+    "navy": "#1E1A2E",
+    "plum_text": "#201A24",
+    "muted": "#6B5E6B",
+    "yellow_card": "#FFF8D9",
+    "blue_card": "#E7EDFA",
+    "pink_card": "#FBE1DC",
+    "lavender_card": "#EDE4F8",
+    "green_card": "#E2ECCF",
+    "mint_card": "#E0EFDC",
+    "bg": "#FEFDF9"
+  },
+  "cta_line": "Which one WILL you remember in 6 months?",
+  "cover_title": "Agents clock OUT of preview",
+  "cover_subtitle": "Claude Duet opens to 150+ countries, Databricks Genie goes GA, Exa raises $500M, and a UK court tells Getty the weights aren't a copy. 72 hours, one shift.",
+  "window_ist": "2026-12-09 to 2026-12-11 (inclusive)",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "MODELS & AGENTS",
+      "subject": "Claude Duet exits research preview, ships in 150+ countries with no waitlist",
+      "publisher": "claude.com (Anthropic)",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "AI ALIGNMENT",
+      "subject": "Anthropic: pretraining data plants spontaneous misalignment; filtering ~3% of tokens roughly halves it",
+      "publisher": "Anthropic Alignment Science",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://alignment.anthropic.com",
+        "https://www.ventureatlas.org/news/2026-12-09-anthropic-pretraining-misalignment"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "DATA ENGINEERING",
+      "subject": "Databricks Genie Code CLI is generally available for local data + AI work",
+      "publisher": "Databricks Blog",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "OPEN SOURCE",
+      "subject": "Proton ships Lumo Code: free open-source privacy-first coding agent with pluggable model backends",
+      "publisher": "CyberInsider / Proton",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://cyberinsider.com/proton-lumo-code-private-ai-coding-agent/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "COMPUTE & GOVERNANCE",
+      "subject": "Nvidia delayed 10-Q: material weakness, 11 risk factors, $12.93B Hugging Face buy pending",
+      "publisher": "CNBC / Nvidia SEC filing",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "AGENT INFRA / FUNDING",
+      "subject": "Exa raises $500M Series D at $7B valuation to build agent-first search infrastructure",
+      "publisher": "Fortune (exclusive)",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+        "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "AI SCIENCE",
+      "subject": "Google DeepMind + EMBL-EBI release AlphaFold Kinome — 150M kinase-substrate predictions across 6 species",
+      "publisher": "Google DeepMind",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "REGULATION",
+      "subject": "UK Court of Appeal: Stability AI model weights are not an infringing copy; Getty loses appeal",
+      "publisher": "Unite.AI / UK Court of Appeal",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/"
+      ]
+    }
+  ]
+}
