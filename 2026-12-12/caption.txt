@@ -1,31 +1,31 @@
 🚀 Data AI News | 12 December 2026
 
-Models crossed a line this week — Anthropic paused Model 7 after it tripped a new alignment threshold, Snowflake and Databricks shipped the AI data layer, NVIDIA moved Vera Rubin to a lease-only model, and the UK wrote the first frontier safety standards.
+Models crossed a line this week — Anthropic paused Model 7 after it tripped a new alignment threshold, Snowflake + Databricks shipped the AI data layer, NVIDIA leased Vera Rubin, and the UK wrote the first frontier safety standards.
 
-8 Data + AI updates from the last 72 hours you can't skip:
+8 Data + AI updates from the last 72 hours:
 
-🚨 Anthropic publishes Dec risk updates — internal Model 7 crosses the Automated-R&D threshold under RSP v3.4; expansion paused, next pretraining slips to Jan 2027
-🧊 Snowflake Cortex ships Claude Haiku 5.5, Grok 4.7, Gemini 4 Carbon & Hydrogen, and GPT-6.1 to GA — five frontier families callable from SQL
-🧞 Databricks Genie for Industries goes GA — industry agents built in Genie Code, queried by business users in Genie One
-🏭 NVIDIA switches Vera Rubin to lease-only for regional clouds — Fleet Intelligence verifies chip location, NVDA fell ~5.5% on the news
-🛡️ Trail of Bits + OpenAI disclose 5 unpatched critical CVEs in Python's orjson — versions 3.10.6–3.13.0, maintainer silent, ~8M downloads/day
-💸 DeepSeek lines up a reported $250B valuation IPO (Reuters via Bloomberg) — the biggest AI listing yet, still under wraps
-⚖️ UK AI Security Institute drops draft frontier-AI safety standards before the G20 Miami meeting — 3 principles on failure, transparency, risk docs
-🧪 NVIDIA researchers: 5.9% (170 / 2,876) of accepted AI-generated CUDA kernels are memory-unsafe — safety prompts don't help; self-review catches only ~1/3
+🚨 Anthropic Dec risk updates — internal Model 7 crosses the Automated-R&D threshold under RSP v3.4; expansion paused, pretraining slips to Jan 2027
+🧊 Snowflake Cortex ships Claude Haiku 5.5, Grok 4.7, Gemini 4 Carbon + Hydrogen, GPT-6.1 to GA — five frontier families callable from SQL
+🧞 Databricks Genie for Industries goes GA — industry agents built in Genie Code, queried in Genie One
+🏭 NVIDIA switches Vera Rubin to lease-only for regional clouds — Fleet Intelligence tracks chip location, NVDA fell ~5.5%
+🛡️ Trail of Bits + OpenAI disclose 5 unpatched critical CVEs in orjson — versions 3.10.6–3.13.0, maintainer silent, ~8M dls/day
+💸 DeepSeek lines up a reported $250B IPO (Reuters via Bloomberg) — biggest AI listing yet
+⚖️ UK AI Security Institute drops draft frontier-AI safety standards pre-G20 Miami
+🧪 NVIDIA: 5.9% (170/2,876) of accepted AI-written CUDA kernels are memory-unsafe — safety prompts don't help
 
 Which one changes YOUR stack? Comment the slide number 👇
 
-Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Save for your next standup or interview, and share with a teammate who missed the news.
 Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
 
 📚 Sources
-• Anthropic Model 7 risk updates — anthropic.com / VentureBeat
-• Snowflake Cortex models GA — docs.snowflake.com
-• Databricks Genie for Industries GA — learn.microsoft.com
-• NVIDIA Vera Rubin lease-only — Forbes Middle East
-• orjson 5 unpatched CVEs — Trail of Bits
-• DeepSeek $250B IPO plan — Bloomberg / Reuters
-• UK AISI draft frontier standards — Reuters
-• NVIDIA AI CUDA kernels memory-unsafe — Help Net Security
+• Model 7 — anthropic.com / VentureBeat
+• Cortex GA — docs.snowflake.com
+• Genie Industries — learn.microsoft.com
+• Vera Rubin — Forbes Middle East
+• orjson CVEs — Trail of Bits
+• DeepSeek IPO — Bloomberg / Reuters
+• UK AISI — Reuters
+• CUDA kernels — Help Net Security
 
-#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #Anthropic #Model7 #RSP #Snowflake #SnowflakeCortex #ClaudeHaiku #Grok #Gemini4 #GPT6 #Databricks #Genie #NVIDIA #VeraRubin #orjson #TrailOfBits #OpenAI #DeepSeek #AISecurity #AISI #G20 #CUDA
+#DataAINews #AgenticAI #AIAgents #DataEngineering #CloudComputing #MachineLearning #LLM #Anthropic #Model7 #Snowflake #SnowflakeCortex #ClaudeHaiku #Grok #Gemini4 #GPT6 #Databricks #Genie #NVIDIA #VeraRubin #orjson #TrailOfBits #OpenAI #DeepSeek #AISI #G20 #CUDA
