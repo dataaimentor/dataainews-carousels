@@ -1,0 +1,112 @@
+{
+  "date_ist": "2026-12-12",
+  "weekday": "Saturday",
+  "day_index": 6,
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral + pastel outlined cards on off-white",
+  "palette_hex": {
+    "purple": "#6B46C1",
+    "purple_dark": "#4A2E8F",
+    "coral": "#C64B3A",
+    "coral_soft": "#F97066",
+    "navy": "#1E1A2E",
+    "plum_text": "#201A24",
+    "muted": "#6B5E6B",
+    "yellow_card": "#FFF8D9",
+    "blue_card": "#E7EDFA",
+    "pink_card": "#FBE1DC",
+    "lavender_card": "#EDE4F8",
+    "green_card": "#E2ECCF",
+    "mint_card": "#E0EFDC",
+    "bg": "#FEFDF9"
+  },
+  "cta_line": "Which one changes YOUR stack?",
+  "cover_title": "Models crossed a LINE",
+  "cover_subtitle": "Anthropic Model 7 tripped a new RSP threshold, Snowflake Cortex and Databricks Genie Industries went GA, NVIDIA swapped Vera Rubin sales for leases, and the UK wrote the first frontier standards.",
+  "window_ist": "2026-12-10 to 2026-12-12 (inclusive)",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "MODELS & ALIGNMENT",
+      "subject": "Anthropic publishes Dec 2026 risk updates: internal Model 7 crosses Automated-R&D threshold under RSP v3.4; expansion paused",
+      "publisher": "Anthropic / VentureBeat",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "DATA + MODELS",
+      "subject": "Snowflake Cortex models GA: Claude Haiku 5.5, Grok 4.7, Gemini 4 Carbon & Hydrogen, GPT-6.1 all generally available in SQL",
+      "publisher": "Snowflake docs",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-10-cortex-models-ga"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "DATA ENGINEERING",
+      "subject": "Databricks Genie for Industries goes GA: industry agents built in Genie Code, queried by business users in Genie One",
+      "publisher": "Databricks / Microsoft Learn",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://learn.microsoft.com/azure/databricks/release-notes/product/2026/december"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "COMPUTE & GOVERNANCE",
+      "subject": "Nvidia switches Vera Rubin to lease-only for regional clouds; Fleet Intelligence verifies chip location; NVDA -5.5% on the news",
+      "publisher": "Forbes Middle East / GuruFocus",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/nvidia-to-offer-vera-rubin-to-regional-cloud-providers-only-under-new-framework-says-huang",
+        "https://www.gurufocus.com/news/9253672/nvidia-nvda-moves-to-leaseonly-model-for-vera-rubin-ai-systems"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "SECURITY",
+      "subject": "Trail of Bits + OpenAI: five unpatched critical CVEs in orjson (Python); maintainer silent; versions 3.10.6-3.13.0 affected; ~8M downloads/day",
+      "publisher": "Trail of Bits",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "INDUSTRY / FUNDING",
+      "subject": "DeepSeek plans Hong Kong IPO at ~$250B valuation (Reuters, via Bloomberg)",
+      "publisher": "Bloomberg / Reuters",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "REGULATION",
+      "subject": "UK AI Security Institute publishes draft voluntary frontier-AI safety standards ahead of G20 Miami meeting",
+      "publisher": "Reuters (via Euronext)",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://live.euronext.com/en/financial-news/britain-publishes-draft-ai-safety-standards-g20-talks"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "AI RESEARCH",
+      "subject": "NVIDIA study: 5.9% of accepted AI-written CUDA kernels (170 of 2,876) are memory-unsafe; safety prompts don't fix it; self-review catches ~1/3",
+      "publisher": "Help Net Security / NVIDIA Research",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/"
+      ]
+    }
+  ]
+}
