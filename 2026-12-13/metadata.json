@@ -1,0 +1,104 @@
+{
+  "date_ist": "2026-12-13",
+  "weekday": "Sunday",
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral on off-white, pastel outlined cards",
+  "window_ist": "2026-12-11 to 2026-12-13 (inclusive)",
+  "cta_line": "Which one CHANGES your stack?",
+  "cover_title": "Astra ships, AI LISTS",
+  "cover_subtitle": "GPT-6.3 Astra lands, Anthropic joins the Nasdaq-100, Databricks goes to Wall St, Maryland calls the Guard — AI's institutional week.",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "FRONTIER MODELS",
+      "subject": "OpenAI ships GPT-6.3 Astra with native audio/video, 24-hour persistent reasoning, and first-ever Critical cybersecurity tier",
+      "publisher": "OpenAI / The Verge / Bloomberg / SiliconANGLE",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "OPEN WEIGHTS",
+      "subject": "Thinking Machines Lab opens Inkling 2 Mini Base — 26.4B pretrained checkpoint pre-SFT/pre-RL under Apache 2.0",
+      "publisher": "MarkTechPost / Unite.AI",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+        "https://www.unite.ai/thinking-machines-lab-shares-pre-assistant-checkpoint-for-research/"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "DATA + AGENTS",
+      "subject": "Databricks ships Genie for Financial Services — credit risk, treasury, AML, insurance underwriting, investment research agents",
+      "publisher": "Bloomberg",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "https://www.bloomberg.com/news/videos/2026-12-11/databricks-targets-wall-street-with-new-ai-product-video"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "SECURITY",
+      "subject": "Trump memo orders civilian agencies to use AI for cyber in 30 days — same day Maryland mobilizes National Guard over AI-assisted cyberattacks hitting 17+ states",
+      "publisher": "Washington Post / Bloomberg / PBS NewsHour / Unite.AI",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/",
+        "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+        "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+        "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "MARKETS",
+      "subject": "Anthropic joins the Nasdaq-100 in annual reshuffle, replacing CoreWeave — first frontier AI lab in the top 100",
+      "publisher": "Bloomberg / TheNextWeb",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+        "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "INDUSTRY",
+      "subject": "OpenAI missed most November revenue targets, enterprise 42% short — WSJ via Bloomberg; 2027 IPO plan still on",
+      "publisher": "Bloomberg / WSJ / TechCrunch / The Decoder",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "CHIPS · CHINA",
+      "subject": "Huawei says 2026 Ascend AI shipments topped 1 million units; forecasts ~10× surge in 2027 despite US export curbs",
+      "publisher": "Bloomberg / SCMP / TheNextWeb",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+        "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+        "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "AGENT INFRA",
+      "subject": "LangChain's 2027 Agent Engineering Report: 33% of 1,100+ engineers cite security/compliance as the #1 deployment barrier; only 12% confident catching production regressions",
+      "publisher": "LangChain",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://www.langchain.com/blog/december-2026-langchain-newsletter"
+      ]
+    }
+  ]
+}

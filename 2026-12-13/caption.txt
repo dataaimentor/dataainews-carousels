@@ -1,0 +1,31 @@
+🚀 Data AI News | 13 December 2026
+
+Astra ships, AI LISTS — the week AI left the lab and joined the index.
+
+8 Data + AI updates from the last 72 hours:
+
+🧠 OpenAI's GPT-6.3 Astra ships: native audio + video, 24-hour persistent reasoning, first "Critical" cyber tier
+🧪 Thinking Machines opens Inkling 2 Mini Base — 26.4B params, Apache 2.0, pre-SFT / pre-RL
+🏦 Databricks Genie for Financial Services ships — credit risk, treasury, AML, underwriting, investment research agents
+🪖 Maryland becomes 1st state to declare emergency over AI-assisted cyberattacks + Trump orders civilian agencies to adopt AI for cyber in 30 days
+📈 Anthropic joins the Nasdaq-100, replacing CoreWeave — first frontier AI lab in the top 100
+💸 OpenAI missed most Nov revenue targets, enterprise 42% short (WSJ) — 2027 IPO still on
+🇨🇳 Huawei says it shipped 1M+ Ascend AI products in 2026, forecasts ~10× surge in 2027 despite US curbs
+🛠️ LangChain's 2027 Agent Engineering Report: security is the #1 deployment barrier (33%); only 12% catch prod regressions
+
+Which one CHANGES your stack? Comment the slide number 👇
+
+Save for your next standup or interview, and share with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
+
+📚 Sources
+• GPT-6.3 Astra — OpenAI / The Verge
+• Inkling 2 Mini Base — MarkTechPost
+• Databricks Genie FS — Bloomberg
+• MD Guard + Trump cyber memo — Washington Post / PBS
+• Anthropic → Nasdaq-100 — Bloomberg
+• OpenAI Nov miss — Bloomberg / WSJ
+• Huawei Ascend 1M — Bloomberg / SCMP
+• LangChain report — langchain.com
+
+#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #OpenAI #GPT6 #Astra #Anthropic #Nasdaq100 #Databricks #Genie #ThinkingMachines #Inkling2 #Huawei #Ascend #LangChain #AgentEngineering #CyberSecurity
