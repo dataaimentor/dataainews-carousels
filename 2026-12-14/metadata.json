@@ -1,0 +1,102 @@
+{
+  "date_ist": "2026-12-14",
+  "weekday": "Monday",
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral on off-white, pastel outlined cards",
+  "window_ist": "2026-12-12 to 2026-12-14 (inclusive)",
+  "cta_line": "Which story takes AI furthest OUT?",
+  "cover_title": "AI leaves the SANDBOX",
+  "cover_subtitle": "Astra runs solo 24h, Claude robots burn pans, Nx leaks 4.3K repos, one voice runs 30 drones — AI is out in the wild.",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "RESEARCH",
+      "subject": "OpenAI publishes 12 math manuscripts on openai/math — ERH, abc and Schanuel with Lean; MIT's A. Sutherland reports ERH Lean checks all pass, external reviewers split",
+      "publisher": "GitHub / MIT (Sutherland) / explainx / Scientific American",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://github.com/openai/math",
+        "https://math.mit.edu/~drew/erh/",
+        "https://explainx.ai/blog/openai-math-december-12-abc-conjecture-erh-schanuel-december-2026"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "CODING AGENTS",
+      "subject": "OpenAI details Codex Persistent Mode for GPT-6.3 Astra — up to 24 hours per task, one prompt, no re-prompt",
+      "publisher": "The Decoder",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+        "https://smartscope.blog/en/blog/gpt-6-3-astra-persistent-mode-up-24-2026/"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "ALIGNMENT",
+      "subject": "Anthropic HHH Robots: text-safe Claude models fail embodied safety — pan on fire in 78/100 runs; avg 62/100 safety fails across 5 Claude models in household simulation",
+      "publisher": "alignment.anthropic.com / FourWeekMBA / MLQ",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://alignment.anthropic.com/2026/hhh-robots/",
+        "https://fourweekmba.com/ai-claude-run-robot-let-a-pan-catch-fire-in-78-of-100-runs/",
+        "https://mlq.ai/news/anthropic-finds-text-safe-ai-models-fail-basic-safety-when-controlling-robots/"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "SECURITY",
+      "subject": "GitHub confirms May Nx Console breach larger than first disclosed — 4,300 private repos copied, +500 vs May; 11 repos had workflow secrets harvested; CVE-2026-48027 (CVSS 9.3); TeamPCP listed data for $50K",
+      "publisher": "SecurityWeek",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "POLICY · CHIPS",
+      "subject": "CBS: Commerce officials say Secretary Lutnick and Dep. Sec. Dabbar acted as a bottleneck on Nvidia-related export probes; Commerce denies",
+      "publisher": "CBS News",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "DEFENSE · AGENTS",
+      "subject": "Lockheed Martin + Swarmer demo at Grand Sky — one voice operator runs 30+ autonomous drones via Lockheed's Lion software stack",
+      "publisher": "The Defense Post / New Atlas / Lockheed Martin",
+      "publication_date": "2026-12-13",
+      "sources": [
+        "https://thedefensepost.com/2026/12/13/lockheed-ai-lets-one-operator-run-swarm-of-30-plus-drones/",
+        "https://www.lockheedmartin.com/en-us/news/features/2026/collaborative-swarm-autonomy-demo.html",
+        "https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "INFRASTRUCTURE",
+      "subject": "Black Box files BSE/NSE disclosure for largest-ever single project order: >$500M (~₹5,000 cr) in AI data-center fiber from an unnamed global hyperscaler; 24–36 month execution; $300M+ new business, ~$200M converted; H1 FY27 backlog $1.04B",
+      "publisher": "BSE / NSE filing via The CODEW",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "https://www.thecodew.com/2026/12/daily-news-coverage-december-14-2026.html",
+        "https://www.bseindia.com/"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "CYBER · HARDWARE",
+      "subject": "AI agent extracts 12 HDCP 2.x device keys from 303 monitor firmwares; HDCP 2.x-protected 4K HDMI Netflix content decrypted and recorded",
+      "publisher": "Tom's Hardware / MLQ",
+      "publication_date": "2026-12-12",
+      "sources": [
+        "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+        "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+      ]
+    }
+  ]
+}

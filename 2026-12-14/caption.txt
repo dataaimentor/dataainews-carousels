@@ -1,0 +1,31 @@
+🚀 Data AI News | 14 December 2026
+
+AI leaves the SANDBOX — this week, agents showed up in math repos, kitchens, GitHub pipelines, drone swarms, hyperscaler fiber orders and your monitor's firmware.
+
+8 Data + AI updates from the last 72 hours you can't skip:
+
+🧮 OpenAI pushes 12 math proofs to openai/math — ERH, abc, Schanuel with Lean; MIT Sutherland's ERH checks pass, reviewers split.
+⏱️ GPT-6.3 Astra Persistent Mode: one prompt, up to 24 hours of autonomous Codex work, no re-prompt.
+🤖 Anthropic HHH Robots: Claude-run robot let a pan burn in 78/100 runs; 62/100 avg safety fails across 5 models in embodied tests.
+💾 GitHub confirms Nx Console breach: 4,300 private repos copied since May 18, 11 with workflow secrets harvested, listed for $50K.
+🛰️ CBS: Commerce officials say Lutnick + Dabbar were a "bottleneck" on Nvidia export probes; Commerce denies.
+🎙️ Lockheed + Swarmer at Grand Sky: one voice runs 30+ autonomous drones via the Lion software stack.
+🏗️ Black Box files BSE/NSE disclosure — $500M+ fiber order from an unnamed hyperscaler, its largest ever, 24–36 month execution.
+🔑 AI agent pulls 12 HDCP 2.x device keys out of 303 monitor firmwares — 4K Netflix decrypted off plain HDMI.
+
+Which story takes AI furthest OUT? Comment the slide number 👇
+
+Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
+
+📚 Sources
+• openai/math — GitHub / MIT Sutherland / explainx
+• Codex Persistent Mode — The Decoder
+• HHH Robots — alignment.anthropic.com
+• Nx Console breach — SecurityWeek
+• Nvidia probes — CBS News
+• Lockheed drone swarm — The Defense Post
+• Black Box order — BSE/NSE filing
+• HDCP firmware keys — Tom's Hardware
+
+#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #OpenAI #Anthropic #Claude #GPT6 #Codex #Lean #AIAlignment #AIsafety #GitHub #Nx #Cybersecurity #Nvidia #ExportControls #LockheedMartin #DroneSwarm #DataCenter #Hyperscaler #Fiber #HDMI #HDCP #AIResearch
