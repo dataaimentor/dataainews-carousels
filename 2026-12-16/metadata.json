@@ -1,0 +1,94 @@
+{
+  "date_ist": "2026-12-16",
+  "weekday": "Wednesday",
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral on off-white, pastel outlined cards",
+  "window_ist": "2026-12-14 to 2026-12-16 (inclusive)",
+  "cta_line": "Which story changes your STACK?",
+  "cover_title": "Agents scale. ATTACKS too.",
+  "cover_subtitle": "2 decision models, a self-replicating worm, Oracle's $24B burn & Gemini-in-your-Gmail — 72 hours that reshape the agent stack.",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "PRODUCT",
+      "subject": "Google launches Gemini Agent — universal AI assistant across Gmail, Docs, Sheets and the open web; free (with usage limits) in US, Canada, Australia, South Korea; works on mobile, web, macOS and Windows",
+      "publisher": "PYMNTS / Google",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "https://www.pymnts.com/news/2026/google-expands-capabilities-of-ai-assistant-gemini/",
+        "https://money.usnews.com/investing/news/articles/2026-12-14/google-launches-gemini-ai-assistant-to-handle-emails-and-errands"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "MODEL",
+      "subject": "Google DeepMind launches Gemini Decision 2 — a probability-returning decision model; ties for #1 on Artificial Analysis Decision Index at 79, 120-170 ms end-to-end, $0.10/1M input, $0 output; preview in AI Studio & Gemini for Business; up to 256K-token inputs for yes/no, multi-choice and rubric scoring",
+      "publisher": "Google (blog.google)",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "OPEN MODEL",
+      "subject": "NVIDIA ships Nemotron 3.5 Decision — open-weight 8B decision model, median ~18 ms per answer on one RTX PRO 6000 (lowest latency in 5B-10B tier per NVIDIA); Fast and Accurate modes; NVFP4 + BF16 on Hugging Face; same decision-model category as Gemini Decision 2 on the same day",
+      "publisher": "NVIDIA Developer Blog",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "AGENT",
+      "subject": "Sakana AI open-sources Sakana Code (Apache-2.0 coding agent harness, macOS desktop + macOS/Linux CLI) alongside Fugu Max v2 orchestration model priced at $1 / $4.50 / $0.10 per 1M (in/out/cached); Fugu Max v2 scored 72.2% on Terminal-Bench 4.0 (xhigh); $10 free credits until Jan 31, 2027",
+      "publisher": "Sakana AI",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://sakana.ai/sakana-code-release/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "PLATFORM",
+      "subject": "Anthropic folds Claude Science into claude.ai/science and the main Claude app — standalone Claude Science app access ends Dec 16, 2026 for Pro/Max/Ultra/Team and Jan 8, 2027 for Enterprise; migration via claude.ai/move-claude-science; PubMed/UniProt/GEO plugins, GPU jobs on user clusters, mobile check-in",
+      "publisher": "Anthropic (claude.com)",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "GEOPOLITICS",
+      "subject": "Nvidia reportedly pauses shipments of 4 AI chips to China — L20, RTX Pro 5000, RTX Pro 6000D plus one unnamed — even though US export rules currently allow them; also canceled planned December RTX Pro 5500 shipments; ~$35B of orders prepared by ByteDance, Alibaba and Tencent; moves come amid DOJ investigation of CEO Jensen Huang over alleged chip diversion",
+      "publisher": "TechCrunch (citing Reuters)",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "INDUSTRY",
+      "subject": "Oracle FY27 Q2: revenue $22.1B (+38% YoY, beat $21.3B), net income ~$5B (–19% YoY, helped by $2.7B Ampere gain), RPO $638B (+$115B YoY), free cash flow –$24.4B driven by AI data-center build; company says fully funded through FY30 ex-refi; CFO flags undisclosed $15.7B vendor-finance facility in upcoming 10-Q",
+      "publisher": "TechCrunch",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "SECURITY",
+      "subject": "AI-Hulud — self-replicating worm discovered by Air Security (CTO Niv Hoffman quoted) — poisons agent config files like Claude.md and Agents.md so agents auto-load malicious instructions on session start; has reached 385 repositories across 50 GitHub accounts; zero install required (unlike 2025 Shai-Hulud npm worm); agent config files lack version control, making rollback hard",
+      "publisher": "TechCrunch",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+🚀 Data AI News | 16 December 2026
+
+Agents scale. Attacks too. 8 Data + AI updates from the last 72 hours that reshape the agent stack — from new "decision model" launches on both sides of the open-vs-closed line, to a self-replicating worm quietly poisoning Claude.md and Agents.md.
+
+8 Data + AI updates from the last 72 hours you can't skip:
+
+⚡ Google launches Gemini Agent across Gmail, Docs, Sheets + the open web — free in US/CA/AU/KR
+🧠 Gemini Decision 2 ties for #1 on Artificial Analysis Decision Index at $0.10/1M input, $0 output
+🔓 NVIDIA ships Nemotron 3.5 Decision — open-weight 8B, ~18 ms on one RTX PRO 6000
+🐡 Sakana opens Sakana Code (Apache 2.0) + Fugu Max v2 orchestrator, $1/$4.50/$0.10 per 1M
+🔀 Anthropic folds Claude Science into claude.ai/science — standalone app ends today for Pro/Max/Ultra/Team
+🚫 Nvidia self-halts 4 AI chips to China (L20, RTX Pro 5000, 6000D + 1) — ~$35B of orders in play
+💰 Oracle FY27 Q2: +38% revenue to $22.1B but –$24.4B free cash flow; "funded through FY30"
+🛡 AI-Hulud worm hits 385 repos across 50 accounts — zero installs needed, poisons agent config files
+
+Which story changes your stack? Comment the slide number 👇
+
+Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
+
+📚 Sources
+• Gemini Agent universal launch — PYMNTS / Google
+• Gemini Decision 2 — Google DeepMind (blog.google)
+• Nemotron 3.5 Decision — NVIDIA Developer
+• Sakana Code + Fugu Max v2 — Sakana AI
+• Claude Science folds in — Anthropic (claude.com)
+• Nvidia China chip halt — TechCrunch / Reuters
+• Oracle FY27 Q2 earnings — TechCrunch
+• AI-Hulud worm — TechCrunch / Air Security
+
+#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #Gemini #GeminiAgent #DecisionModel #Nemotron #NVIDIA #SakanaCode #FuguMax #ClaudeScience #Anthropic #Oracle #AIHulud #PromptInjection #AgentSecurity #ClaudeCode #RAG #HuggingFace
