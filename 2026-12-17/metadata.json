@@ -1,0 +1,106 @@
+{
+  "date_ist": "2026-12-17",
+  "weekday": "Thursday",
+  "cover_layout": "Hand-drawn Caveat + Kalam (default)",
+  "visual_style": "Hand-drawn (default)",
+  "palette": "Brand purple + coral on off-white, pastel outlined cards",
+  "window_ist": "2026-12-15 to 2026-12-17 (inclusive)",
+  "cta_line": "Which story changes your STACK?",
+  "cover_title": "Gates, routers, BILLS.",
+  "cover_subtitle": "A gated cyber model, a $5.25B Kentucky bond, Google's $1B FTC bill, Claude's auto-router & a 41%-energy coding agent — 72 hours when the agent layer got priced.",
+  "stories": [
+    {
+      "slide": 2,
+      "category": "SECURITY",
+      "subject": "Google DeepMind debuts Gemini Titanium — a frontier cyber-defense model that found 100+ zero-days in 48 hours and scored 92.2 on SEC-Bench Pro; invite-only to vetted defenders via a new Fairwind Beacon tier; priced at $6/M input and $30/M output tokens",
+      "publisher": "Google (blog.google)",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+        "https://qz.com/google-gemini-titanium-cybersecurity-ai-model-partners-121626"
+      ]
+    },
+    {
+      "slide": 3,
+      "category": "MODEL",
+      "subject": "Google launches Gemini Live Duplex 1 — a full-duplex speech-to-speech model that can listen, watch and talk simultaneously; 88.4% on Full-Duplex-Bench; live in AI Studio + Gemini API with new session-time billing; Gemini Live 1 (half-duplex) ships alongside",
+      "publisher": "Google (blog.google)",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://thenewstack.io/gemini-live-duplex-voice/"
+      ]
+    },
+    {
+      "slide": 4,
+      "category": "OPEN MODEL",
+      "subject": "DeepSeek drops V4.1-Flash-1214 — open-weight (MIT) agent model with parallel tool calls and desktop computer use; 61.1 on Terminal-Bench 4.1, 83.3 on OSWorld, 1M-token context; same $0.15 / 1M token price as the previous Flash",
+      "publisher": "MarkTechPost / DeepSeek",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+        "https://tech-insider.org/deepseek-v4-1-flash-1214-open-weights-parallel-tool-calls-computer-use/",
+        "https://www.together.ai/models/deepseek-v4-1-flash-1214"
+      ]
+    },
+    {
+      "slide": 5,
+      "category": "AGENT",
+      "subject": "Claude Enterprise ships Auto — an automatic model router that picks between Haiku, Sonnet and Opus 5.5 per chat; in beta; can override admin effort limits; 28-day retention on routed chats (no ZDR, no HIPAA/CMEK)",
+      "publisher": "Anthropic (claude.com)",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://claude.com/resources/articles/auto-model-router",
+        "https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/",
+        "https://mlq.ai/news/claude-enterprise-adds-an-auto-router-that-picks-haiku-sonnet-or-opus/"
+      ]
+    },
+    {
+      "slide": 6,
+      "category": "POLICY",
+      "subject": "Google reaches a record $1 BILLION FTC settlement over COPPA — the complaint said its Gemini chatbot was reachable by under-13s; Google will also let schools and parents switch AI Mode OFF in Search; largest FTC child-privacy penalty ever",
+      "publisher": "CBS News / Fortune",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+        "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+        "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+      ]
+    },
+    {
+      "slide": 7,
+      "category": "AGENT",
+      "subject": "GitHub Copilot Fusion uses ~41% LESS energy per attempt than the runner-up on Terminal-Bench 4.1; research run with the Microsoft AI for Good Lab; argues a smaller, smarter agent can beat a bigger one on the same task",
+      "publisher": "GitHub Blog",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "https://www.tokenpost.com/news/technology/75823",
+        "https://itwire.com/business-it-news/business-software/github-copilot-fusion-shows-smarter-ai-can-beat-bigger-ai-at-a-fraction-of-the-cost"
+      ]
+    },
+    {
+      "slide": 8,
+      "category": "INFRA",
+      "subject": "Anthropic agrees to subsidize TeraWulf's $5.25B bond raise for an Anthropic-leased Kentucky data-center campus — Anthropic covers coupon interest above 8.6%; unusual structure where the tenant takes the rate risk, not the landlord",
+      "publisher": "TNW / Benzinga",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://thenextweb.com/news/anthropic-terawulf-bond-interest-subsidy-kentucky",
+        "https://www.benzinga.com/news/financing/26/12/64120375/terawulf-eyes-5-25-billion-debt-raise-to-power-construction-of-anthropic-leased-data-center-campus"
+      ]
+    },
+    {
+      "slide": 9,
+      "category": "SCIENCE",
+      "subject": "Takeda switches on an autonomous AI-driven drug R&D hub in the US — self-driving labs on AWS, built with Atinary Technologies; closes the hypothesis-experiment-result-retrain loop without a human in the middle; part of Takeda's ~$1.7B AI partnership stack",
+      "publisher": "Nikkei Asia",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us",
+        "https://aws.amazon.com/blogs/physical-ai/atinarys-ai-self-driving-labs-on-aws-accelerate-rd-for-takeda-and-mit/"
+      ]
+    }
+  ]
+}

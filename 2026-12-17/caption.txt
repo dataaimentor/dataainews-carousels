@@ -1,0 +1,31 @@
+🚀 Data AI News | 17 December 2026
+
+Gates, routers, bills. 8 Data + AI updates from the last 72 hrs where the agent layer got PRICED — a gated cyber model, a $5.25B infra bond, Google's $1B kids-AI bill & Claude's Auto router.
+
+8 Data + AI updates from the last 72 hours you can't skip:
+
+🔐 Google Gemini Titanium — cyber-defense model finds 100+ zero-days in 48 hrs, invite-only at $6/$30 per M
+🗣️ Gemini Live Duplex 1 ships full-duplex voice + vision, 88.4% on Full-Duplex-Bench, in AI Studio
+🤖 DeepSeek V4.1-Flash-1214 goes agent-native — 61.1 Terminal-Bench, 83.3 OSWorld, MIT weights, $0.15/M
+🔀 Claude Enterprise ships Auto — a model router across Haiku, Sonnet & Opus 5.5 (beta)
+🧾 Google will pay a record $1B FTC settlement over Gemini for under-13s; schools can switch AI off in Search
+⚡ GitHub Copilot Fusion uses ~41% less energy per attempt than runner-up on Terminal-Bench 4.1
+🏗️ Anthropic subsidizes TeraWulf's $5.25B bond — pays any coupon interest above 8.6% on Kentucky site
+🧬 Takeda switches on an autonomous AI drug R&D hub in the US — self-driving labs on AWS w/ Atinary
+
+Which story changes your STACK? Comment the slide number 👇
+
+Save this post for your next standup or interview, and share it with a teammate who missed the news.
+Follow @dataaimentor for daily Data, AI, Cloud & Agentic AI updates.
+
+📚 Sources
+• Gemini Titanium cyber-defense — Google (blog.google)
+• Gemini Live Duplex 1 — Google (blog.google)
+• DeepSeek V4.1-Flash-1214 — MarkTechPost / DeepSeek
+• Claude Enterprise Auto router — Anthropic (claude.com)
+• Google $1B FTC COPPA settlement — CBS News / Fortune
+• GitHub Copilot Fusion energy — GitHub Blog
+• Anthropic–TeraWulf bond subsidy — TNW / Benzinga
+• Takeda autonomous AI drug hub — Nikkei Asia
+
+#DataAINews #AgenticAI #AIAgents #ArtificialIntelligence #DataEngineering #CloudComputing #TechNews #MachineLearning #LLM #GeminiTitanium #GeminiLiveDuplex #DeepSeekFlash #ClaudeEnterprise #AutoRouter #COPPA #CopilotFusion #TeraWulf #Anthropic #Takeda #SelfDrivingLabs #ComputerUse #OpenWeights #AIInfra #AIRegulation #AgentEnergy
