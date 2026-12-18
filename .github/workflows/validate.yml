@@ -1,0 +1,26 @@
+name: Validate carousel packages
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Pillow
+        run: pip install Pillow==11.0.0
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate packages (historical warnings do not fail CI)
+        run: python scripts/validate_carousels.py
+      - name: Check index.json is up to date
+        run: python scripts/validate_carousels.py --check-index
