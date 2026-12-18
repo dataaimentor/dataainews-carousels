@@ -1,0 +1,213 @@
+{
+  "account": "@dataainews",
+  "package_count": 8,
+  "packages": [
+    {
+      "date": "2026-12-09",
+      "slides": [
+        "01-cover.jpg",
+        "02-agent-read-layer.jpg",
+        "03-greenlight.jpg",
+        "04-ergo.jpg",
+        "05-trainium4-rubin.jpg",
+        "06-cognition.jpg",
+        "07-baseten.jpg",
+        "08-f5-zenity.jpg",
+        "09-nvidia-spacex.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 1832,
+      "cover_title": "Agents grew up this week",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slides": [
+        "01-cover.jpg",
+        "02-gemini-minis.jpg",
+        "03-minimax-m4.jpg",
+        "04-cas-breach.jpg",
+        "05-gemini-coding.jpg",
+        "06-broadcom.jpg",
+        "07-openai-safety.jpg",
+        "08-uk-cma-meta.jpg",
+        "09-amca-funding.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 1831,
+      "cover_title": "Agents clocked in this week",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slides": [
+        "01-cover.jpg",
+        "02-claude-duet.jpg",
+        "03-pretraining-misalign.jpg",
+        "04-databricks-genie.jpg",
+        "05-proton-lumo.jpg",
+        "06-nvidia-10q.jpg",
+        "07-exa-500m.jpg",
+        "08-alphafold-kinome.jpg",
+        "09-uk-weights-ruling.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 2054,
+      "cover_title": "Agents clock OUT of preview",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slides": [
+        "01-cover.jpg",
+        "02-model-7.jpg",
+        "03-snowflake-cortex.jpg",
+        "04-databricks-genie.jpg",
+        "05-nvidia-vera-rubin.jpg",
+        "06-orjson-cves.jpg",
+        "07-deepseek-ipo.jpg",
+        "08-uk-aisi.jpg",
+        "09-cuda-unsafe.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 1995,
+      "cover_title": "Models crossed a LINE",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slides": [
+        "01-cover.jpg",
+        "02-frontier-models.jpg",
+        "03-open-weights.jpg",
+        "04-data-agents.jpg",
+        "05-security.jpg",
+        "06-markets.jpg",
+        "07-industry.jpg",
+        "08-chips-china.jpg",
+        "09-agent-infra.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 1837,
+      "cover_title": "Astra ships, AI LISTS",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slides": [
+        "01-cover.jpg",
+        "02-openai-math.jpg",
+        "03-codex-persistent.jpg",
+        "04-claude-robots.jpg",
+        "05-github-nx.jpg",
+        "06-nvidia-commerce.jpg",
+        "07-lockheed-swarm.jpg",
+        "08-black-box.jpg",
+        "09-hdcp-crack.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 2078,
+      "cover_title": "AI leaves the SANDBOX",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slides": [
+        "01-cover.jpg",
+        "02-gemini-agent.jpg",
+        "03-gemini-decision2.jpg",
+        "04-nemotron-decision.jpg",
+        "05-sakana-code.jpg",
+        "06-claude-science.jpg",
+        "07-nvidia-china.jpg",
+        "08-oracle-burn.jpg",
+        "09-ai-hulud.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 2018,
+      "cover_title": "Agents scale. ATTACKS too.",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slides": [
+        "01-cover.jpg",
+        "02-gemini-titanium.jpg",
+        "03-live-duplex.jpg",
+        "04-deepseek-flash.jpg",
+        "05-claude-auto.jpg",
+        "06-ftc-google.jpg",
+        "07-copilot-fusion.jpg",
+        "08-anthropic-terawulf.jpg",
+        "09-takeda-hub.jpg",
+        "10-cta.jpg"
+      ],
+      "slide_count": 10,
+      "caption_file": "caption.txt",
+      "caption_chars": 2070,
+      "cover_title": "Gates, routers, BILLS.",
+      "story_count": 8,
+      "errors": [],
+      "warnings": [
+        "10 slide(s) at 2160x2700 (4:5 but not 1080x1350)",
+        "caption first line is not the Comment BRIEF CTA",
+        "caption funnels follows to @dataaimentor (should be @dataainews)"
+      ]
+    }
+  ]
+}
